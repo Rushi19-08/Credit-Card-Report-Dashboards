@@ -1,4 +1,4 @@
-# 🔄 CSV → SQL → Power BI Workflow
+# 🔄 SQL → Power BI Workflow
 
 This project follows an end-to-end data analytics process where raw data from CSV files is first loaded into a SQL database, transformed using SQL queries, and then connected to Power BI for visualization.
 
