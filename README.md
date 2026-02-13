@@ -33,9 +33,9 @@ This project follows an end-to-end data analytics process where raw data from CS
 ## 📐 Step 4: Data Modeling & Measures (Power BI)
 - Created calculated measures using DAX
 - Built KPIs:
--- 💰 Total Revenue
--- 💳 Interest Earned
--- 🔢 Total Transaction Count
+   💰 Total Revenue
+   💳 Interest Earned
+   🔢 Total Transaction Count
 - Designed a clean star-like data model
 
 ## 📊 Step 5: Dashboard Creation (Power BI)
