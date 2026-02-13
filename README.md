@@ -2,37 +2,29 @@
 
 This project follows an end-to-end data analytics process where raw data from CSV files is first loaded into a SQL database, transformed using SQL queries, and then connected to Power BI for visualization.
 
-##🗂️ Step 1: Load CSV File into SQL
+## 🗂️ Step 1: Load CSV File into SQL
 - Imported raw transaction data from CSV files into a SQL database
 - Created tables with appropriate data types
-= Ensured data consistency and integrity during the load process
+- Ensured data consistency and integrity during the load process
 
 🔹 Example Process
--Create table in SQL
--Use CSV import tools (BULK INSERT / Import Wizard)
--Validate row counts and column formats
+- Create table in SQL
+- Use CSV import tools (BULK INSERT / Import Wizard)
+- Validate row counts and column formats
 
-🧹 Step 2: Data Cleaning & Transformation (SQL)
-
-Removed duplicates and handled missing values
-
-Converted date fields and derived time-based columns (Quarter, Month)
-
-Aggregated transaction data for analysis
-
-Prepared analytics-ready datasets using SQL queries
+## 🧹 Step 2: Data Cleaning & Transformation (SQL)
+- Removed duplicates and handled missing values
+- Converted date fields and derived time-based columns (Quarter, Month)
+- Aggregated transaction data for analysis
+- Prepared analytics-ready datasets using SQL queries
 
 🔹 SQL Techniques Used
+- SELECT, WHERE, GROUP BY, CASE
+- Aggregations (SUM, COUNT)
+- Date functions
+- Joins (if multiple tables)
 
-SELECT, WHERE, GROUP BY, CASE
-
-Aggregations (SUM, COUNT)
-
-Date functions
-
-Joins (if multiple tables)
-
-🔗 Step 3: Connect SQL to Power BI
+## 🔗 Step 3: Connect SQL to Power BI
 
 Connected Power BI directly to the SQL database
 
@@ -76,10 +68,9 @@ Focused on clear layout and business storytelling
 
 📊 Power BI
 
-🔄 Power Query
+- 🔄 Power Query
+- 📈 DAX
 
-📈 DAX
-
-🎯 Project Objective
+##🎯 Project Objective
 
 To demonstrate a real-world data analytics pipeline from raw CSV data to SQL database and Power BI dashboards, enabling accurate insights and data-driven decisions.
